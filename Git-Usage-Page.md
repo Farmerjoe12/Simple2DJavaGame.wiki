@@ -10,7 +10,8 @@ git status
 - Checks what changes are staged/unstage for commit   
 
 git log      
-- Shows a commit history of the current branch       
+- Shows a commit history of the current branch     
+  
 git add filename   
 - Adds files to be committed  
 - add . adds all files  
